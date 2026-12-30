@@ -1,6 +1,13 @@
 {
-  "latest": "0.3.15",
+  "latest": "0.3.16",
   "versions": [
+    {
+      "version": "0.3.16",
+      "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@88c704695134740fd733dae9da0cd12f4b9462b2/mirror/guardrail-sanitizer-0.3.16-linux-x86_64",
+      "sha256": "e09044654b13278d12b13afe45c90c0cf8f11fbdf2f806bbf1a30a0e6d7f50ab",
+      "size": 4333048,
+      "notes": "窄屏浮出菜单裁剪修复；含 0.3.15 提层、0.3.14 icon 轨、0.3.13 签发表单重设计"
+    },
     {
       "version": "0.3.15",
       "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@fff4187e1f086105435e5e206221f592c9ac9d0a/mirror/guardrail-sanitizer-0.3.15-linux-x86_64",
