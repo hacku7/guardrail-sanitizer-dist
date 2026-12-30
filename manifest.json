@@ -1,0 +1,53 @@
+{
+  "latest": "0.3.6",
+  "versions": [
+    {
+      "version": "0.3.6",
+      "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@683d28868a4350f5fa8ed5dd700c4b77c8972dc0/mirror/guardrail-sanitizer-0.3.6-linux-x86_64",
+      "sha256": "d681e3703243914896d9f16f7f2bd220ddd460d3ed8ff8e38d627d00c21325bc",
+      "notes": "汇聚数据口径校正：请求/失败/成本改为账号级近7天窗口（window_7d_*，与 vm2api 面板 usage 同值，悬停看 5h/今日/累计），util/status 取面板规范字段（旧版回退 passive），接近限额改用 vm2api near_limit 标记；VM 账单累计分离为 vm_totals（用量明细视图/实例面板头标「累计」），无账号 VM 行标「累计」、未归属流量标「(未归属)」；邮箱默认脱敏（me***@domain，可切换，搜索仍按完整邮箱）；修复同 VM 多账号重复计成本与实例面板头请求0/成本$0"
+    },
+    {
+      "version": "0.3.5",
+      "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@d30cb22a455a1bf239051af12cb553d526608231/mirror/guardrail-sanitizer-0.3.5-linux-x86_64",
+      "sha256": "24e57dff6f85174cd906e20b0ff1e964f5347fb4e4966e7ebfcbac2621021b14",
+      "notes": "汇聚仪表盘信息架构重做+设计审计修复：账号×用量合并单表（默认 7d 利用率降序=风险优先）+ 列头排序/搜索/只看接近限额/全部折叠/自动刷新30s/更新时间/实例下钻；KPI 分格汇总条（dash/update/agg 统一）、util 阈值 meter+图例、语义状态 pill、sticky 表头、skeleton+aria 加载态、空态图标与提示、明主题对比度 WCAG AA；纯前端，后端不变"
+    },
+    {
+      "version": "0.3.4",
+      "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@main/mirror/guardrail-sanitizer-0.3.4-linux-x86_64",
+      "sha256": "64ec06c88e36a5181115ee0aa29e73b47555a12b6cfb5f04da665c088c31a9eb",
+      "notes": "控制台交互人性化：作用域优先侧栏（单一作用域选择器切换全局/实例，全局与实例导航不再同屏混杂）+ 功能组合脏态提示（未保存更改徽章+保存按钮高亮+草稿说明，勾选须点保存才热加载生效）；纯前端，后端不变"
+    },
+    {
+      "version": "0.3.3",
+      "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@main/mirror/guardrail-sanitizer-0.3.3-linux-x86_64",
+      "sha256": "22155c09ebb46e2c6cb9c5fe4e8c2ed4b28d9678f8690be792ce6722d4f12f29",
+      "notes": "商业级控制台 UI 重写：固定侧边栏导航（实例/全局/当前实例功能/租户分组）+ 顶栏视图标题与实例徽章 + 卡片/表格/按钮设计令牌统一 + 明暗主题切换 + 居中登录卡；纯前端，保留全部功能与 id，后端不变"
+    },
+    {
+      "version": "0.3.2",
+      "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@main/mirror/guardrail-sanitizer-0.3.2-linux-x86_64",
+      "sha256": "7a3a78c0621a974cad09c4bba0fb287c62dddf90ebc7c7b482f3d04b93fe2940",
+      "notes": "实例为中心控制台（本机自动纳入汇聚/实例列表/账号开通）+ profiles 以 endpoint 为中心直接勾功能开关（user_id/Claude协议头等）+ federated 支持 POST update/rollback/preview；自更新下载重试+600s超时（慢速egress），opt-z 缩体"
+    },
+    {
+      "version": "0.3.1",
+      "url": "https://github.com/hacku7/guardrail-sanitizer-dist/releases/download/v0.3.1/guardrail-sanitizer-0.3.1-linux-x86_64",
+      "sha256": "ff2f8286e8c2a90181da9f3165a3e491bc09cf34d457ae7d9e05aa950e3a5486",
+      "notes": "联邦注册 base_url 自动取根：填根域名或 admin 端点 URL 均可（path/query/fragment 归一），汇聚/远程管理直接用端点 URL + Master key"
+    },
+    {
+      "version": "0.3.0",
+      "url": "https://github.com/hacku7/guardrail-sanitizer-dist/releases/download/v0.3.0/guardrail-sanitizer-0.3.0-linux-x86_64",
+      "sha256": "b15b675a7bca3afe082f30c9efee5826ffcfd74f4d5f1c41f58ce851619563fb",
+      "notes": "多实例联邦管理 + 跨VM汇聚仪表盘 + 租户子key（instances/vms scope + read/manage）；含 profiles 功能组合与 PUT rules EBUSY 修复"
+    },
+    {
+      "version": "0.2.0",
+      "url": "https://github.com/hacku7/guardrail-sanitizer-dist/releases/download/v0.2.0/guardrail-sanitizer-0.2.0-linux-x86_64",
+      "sha256": "68964f009dc5307233e7bb029eabd8a51648795c44c8836ba046e9317e3e9c12",
+      "notes": "profiles 按 endpoint 功能组合；修复 Docker 文件 bind-mount 下控制台改规则 EBUSY"
+    }
+  ]
+}
