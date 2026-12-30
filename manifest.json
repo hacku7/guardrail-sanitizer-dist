@@ -1,11 +1,23 @@
 {
-  "latest": "0.3.9",
+  "latest": "0.3.10",
   "versions": [
+    {
+      "version": "0.3.10",
+      "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@d4308957f45dc443187853f9e3405f11cd59dd19/mirror/guardrail-sanitizer-0.3.10-linux-x86_64",
+      "sha256": "6981c1be5ac2736261b10b1a81ab59f96041fe32cc1635f66edfd8938cfd6fc5",
+      "notes": "0.3.10: 修复 0.3.9 控制台 inline script 括号缺失（整页 JS 失效）；用量看板实例必选同 0.3.9"
+    },
+    {
+      "version": "0.3.10-f",
+      "url": "https://fastly.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@d4308957f45dc443187853f9e3405f11cd59dd19/mirror/guardrail-sanitizer-0.3.10-linux-x86_64",
+      "sha256": "6981c1be5ac2736261b10b1a81ab59f96041fe32cc1635f66edfd8938cfd6fc5",
+      "notes": "0.3.10 同二进制 fastly CDN 避让标签"
+    },
     {
       "version": "0.3.9",
       "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@0848748215aa1b9c647b9092b1aaca1a6f0735cd/mirror/guardrail-sanitizer-0.3.9-linux-x86_64",
       "sha256": "08dc8a16accf28460daf02af23f2279e003d732d3f806d7994cacbab25a4af08",
-      "notes": "0.3.9: 用量看板实例必选；租户子key 无参不再全量聚合；tenant/scope；aggregate?instance="
+      "notes": "0.3.9: 用量看板实例必选；控制台脚本缺陷已由 0.3.10 修复"
     },
     {
       "version": "0.3.8",
