@@ -1,6 +1,13 @@
 {
-  "latest": "0.3.12",
+  "latest": "0.3.13",
   "versions": [
+    {
+      "version": "0.3.13",
+      "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@f683f6ef521ec3ac36769d4ccc88c2b23bd104f0/mirror/guardrail-sanitizer-0.3.13-linux-x86_64",
+      "sha256": "9911b78c4fc24217363abe82f16df1a6ff8c03df9fcac7629e994f05f42bba1f",
+      "size": 4333048,
+      "notes": "签发子key 表单重设计：标签化卡片网格、实例多选跨行、有效天数(0=永久)换算；窄屏单列"
+    },
     {
       "version": "0.3.12",
       "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@0431de7148a32a30d55556596af67d3c4cfca903/mirror/guardrail-sanitizer-0.3.12-linux-x86_64",
