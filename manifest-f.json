@@ -1,0 +1,41 @@
+{
+  "latest": "0.3.10",
+  "versions": [
+    {
+      "version": "0.3.10",
+      "url": "https://fastly.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@d4308957f45dc443187853f9e3405f11cd59dd19/mirror/guardrail-sanitizer-0.3.10-linux-x86_64",
+      "sha256": "6981c1be5ac2736261b10b1a81ab59f96041fe32cc1635f66edfd8938cfd6fc5",
+      "notes": "0.3.10: 修复 0.3.9 控制台 inline script 括号缺失（整页 JS 失效）；用量看板实例必选同 0.3.9"
+    },
+    {
+      "version": "0.3.10-f",
+      "url": "https://fastly.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@d4308957f45dc443187853f9e3405f11cd59dd19/mirror/guardrail-sanitizer-0.3.10-linux-x86_64",
+      "sha256": "6981c1be5ac2736261b10b1a81ab59f96041fe32cc1635f66edfd8938cfd6fc5",
+      "notes": "0.3.10 同二进制 fastly CDN 避让标签"
+    },
+    {
+      "version": "0.3.9",
+      "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@0848748215aa1b9c647b9092b1aaca1a6f0735cd/mirror/guardrail-sanitizer-0.3.9-linux-x86_64",
+      "sha256": "08dc8a16accf28460daf02af23f2279e003d732d3f806d7994cacbab25a4af08",
+      "notes": "0.3.9: 用量看板实例必选；控制台脚本缺陷已由 0.3.10 修复"
+    },
+    {
+      "version": "0.3.8",
+      "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@9bd9602f5f0177cf1c52a12e7db51b3262b5f963/mirror/guardrail-sanitizer-0.3.8-linux-x86_64",
+      "sha256": "03cf55df0888cb1bea6aca63d726262a5fce78ffb56a2364bcdb61bd6b336ae7",
+      "notes": "0.3.8: include_code 规则级开关，规则9 连代码围栏/行内代码内蒸馏标记一起改写"
+    },
+    {
+      "version": "0.3.7",
+      "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@dd1de6be23c8ec2862cc606e1ec679461ec18b67/mirror/guardrail-sanitizer-0.3.7-linux-x86_64",
+      "sha256": "ea8b34e58205a513abd30aee6acfbec821f0afa94140d1732e64d4db8f819025",
+      "notes": "0.3.7: endpoints.paths 支持 URL origin 匹配(请求 Host/本机 upstream)+preview _host+审计 host 字段"
+    },
+    {
+      "version": "0.3.8-r2",
+      "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@9bd9602f5f0177cf1c52a12e7db51b3262b5f963/mirror/guardrail-sanitizer-0.3.8-linux-x86_64",
+      "sha256": "03cf55df0888cb1bea6aca63d726262a5fce78ffb56a2364bcdb61bd6b336ae7",
+      "notes": "0.3.8 同二进制避让标签（AINet 0.3.8 目录异常期间使用）"
+    }
+  ]
+}
