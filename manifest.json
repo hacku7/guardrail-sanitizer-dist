@@ -1,6 +1,13 @@
 {
-  "latest": "0.3.13",
+  "latest": "0.3.14",
   "versions": [
+    {
+      "version": "0.3.14",
+      "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@aed04e3a343f0aa51cf377e009b9cbc52c792a2d/mirror/guardrail-sanitizer-0.3.14-linux-x86_64",
+      "sha256": "46d403b217408ac96a29d374290243a90479415a08731f3697872e4dd034a417",
+      "size": 4333048,
+      "notes": "窄屏(≤700px)侧栏 icon 轨 + 菜单浮出 + 表单单列；含 0.3.13 签发表单重设计"
+    },
     {
       "version": "0.3.13",
       "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@f683f6ef521ec3ac36769d4ccc88c2b23bd104f0/mirror/guardrail-sanitizer-0.3.13-linux-x86_64",
