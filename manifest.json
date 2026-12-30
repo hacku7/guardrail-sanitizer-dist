@@ -1,6 +1,13 @@
 {
-  "latest": "0.3.10",
+  "latest": "0.3.11",
   "versions": [
+    {
+      "version": "0.3.11",
+      "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@bf4dfedef96d9c787cdd733f55891c93550bd4b1/mirror/guardrail-sanitizer-0.3.11-linux-x86_64",
+      "sha256": "c454d1cf25db0ee1ae20397a3f307207f3ac5919cd21f2ae26e1c2f1d9e2b57a",
+      "size": 4330104,
+      "notes": "签发子key 实例多选必选（=租户用量看板可见范围）；服务端 instances 空 400 不再回落全量"
+    },
     {
       "version": "0.3.10",
       "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@d4308957f45dc443187853f9e3405f11cd59dd19/mirror/guardrail-sanitizer-0.3.10-linux-x86_64",
