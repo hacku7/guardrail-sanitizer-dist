@@ -1,6 +1,13 @@
 {
-  "latest": "0.3.16",
+  "latest": "0.3.17",
   "versions": [
+    {
+      "version": "0.3.17",
+      "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@c31575037f5af95ca9b723e37a72d62c05bbaec7/mirror/guardrail-sanitizer-0.3.17-linux-x86_64",
+      "sha256": "de551b6ba57d845e8ac8227b4c57267f6733f753d72110722014f788f67bc767",
+      "size": 4335976,
+      "notes": "租户默认汇聚授权内全部实例；本机按注册名显示且租户可取数（local_key/local_name）；read 租户隐藏密钥管理"
+    },
     {
       "version": "0.3.16",
       "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@88c704695134740fd733dae9da0cd12f4b9462b2/mirror/guardrail-sanitizer-0.3.16-linux-x86_64",
