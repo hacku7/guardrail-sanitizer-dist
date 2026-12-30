@@ -1,0 +1,17 @@
+{
+  "latest": "0.3.8",
+  "versions": [
+    {
+      "version": "0.3.8",
+      "url": "https://github.com/hacku7/guardrail-sanitizer-dist/releases/download/v0.3.8/guardrail-sanitizer-0.3.8-linux-x86_64",
+      "sha256": "03cf55df0888cb1bea6aca63d726262a5fce78ffb56a2364bcdb61bd6b336ae7",
+      "notes": "0.3.8: include_code（GitHub release 直链变体，供 jsDelivr 大文件受限出口）"
+    },
+    {
+      "version": "0.3.7",
+      "url": "https://github.com/hacku7/guardrail-sanitizer-dist/releases/download/v0.3.7/guardrail-sanitizer-0.3.7-linux-x86_64",
+      "sha256": "ea8b34e58205a513abd30aee6acfbec821f0afa94140d1732e64d4db8f819025",
+      "notes": "0.3.7"
+    }
+  ]
+}
