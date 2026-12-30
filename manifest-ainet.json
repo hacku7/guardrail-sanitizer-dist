@@ -1,0 +1,17 @@
+{
+  "latest": "0.3.8-r2",
+  "versions": [
+    {
+      "version": "0.3.8-r2",
+      "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@9bd9602f5f0177cf1c52a12e7db51b3262b5f963/mirror/guardrail-sanitizer-0.3.8-linux-x86_64",
+      "sha256": "03cf55df0888cb1bea6aca63d726262a5fce78ffb56a2364bcdb61bd6b336ae7",
+      "notes": "0.3.8 同二进制；AINet 版本库 0.3.8 目录异常避让标签"
+    },
+    {
+      "version": "0.3.9-probe",
+      "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@9bd9602f5f0177cf1c52a12e7db51b3262b5f963/mirror/guardrail-sanitizer-0.3.8-linux-x86_64",
+      "sha256": "03cf55df0888cb1bea6aca63d726262a5fce78ffb56a2364bcdb61bd6b336ae7",
+      "notes": "probe label, 0.3.8 bits"
+    }
+  ]
+}
