@@ -1,6 +1,13 @@
 {
-  "latest": "0.3.11",
+  "latest": "0.3.12",
   "versions": [
+    {
+      "version": "0.3.12",
+      "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@0431de7148a32a30d55556596af67d3c4cfca903/mirror/guardrail-sanitizer-0.3.12-linux-x86_64",
+      "sha256": "c8f037294807bbe165115b09f1e6f271578ee7b45673c0e44d51f68df40da11e",
+      "size": 4333048,
+      "notes": "看板过滤已删容器：billing 历史累计按活体 VM 集合(dashboard.vms ∪ usage.accounts)交集；null 未归属行仅活体未归属账号存在时保留"
+    },
     {
       "version": "0.3.11",
       "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@bf4dfedef96d9c787cdd733f55891c93550bd4b1/mirror/guardrail-sanitizer-0.3.11-linux-x86_64",
