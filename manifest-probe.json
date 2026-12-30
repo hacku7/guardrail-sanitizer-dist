@@ -1,0 +1,23 @@
+{
+  "latest": "0.3.8",
+  "versions": [
+    {
+      "version": "0.3.8",
+      "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@a38d0fb1e111bb06225a48d12f479012f0fa70c5/manifest.json",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "notes": "probe tiny"
+    },
+    {
+      "version": "0.3.7",
+      "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@9bd9602f5f0177cf1c52a12e7db51b3262b5f963/mirror/guardrail-sanitizer-0.3.8-linux-x86_64",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "notes": "probe full jsdelivr"
+    },
+    {
+      "version": "0.3.6",
+      "url": "https://github.com/hacku7/guardrail-sanitizer-dist/releases/download/v0.3.8/guardrail-sanitizer-0.3.8-linux-x86_64",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "notes": "probe full github"
+    }
+  ]
+}
