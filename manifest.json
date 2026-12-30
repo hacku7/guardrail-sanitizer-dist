@@ -1,6 +1,13 @@
 {
-  "latest": "0.3.17",
+  "latest": "0.3.18",
   "versions": [
+    {
+      "version": "0.3.18",
+      "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@4e55fafd3640c1dd294e394dcef1aa052305fd79/mirror/guardrail-sanitizer-0.3.18-linux-x86_64",
+      "sha256": "4201513e1b04f8fc2426451025cf1218e47b503329a214e9348917614f5e7b51",
+      "size": 4334168,
+      "notes": "移除租户用量明细 tab 与 tenant/billing 端点；含 0.3.17 租户默认汇聚/本机凭据/实例名显示"
+    },
     {
       "version": "0.3.17",
       "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@c31575037f5af95ca9b723e37a72d62c05bbaec7/mirror/guardrail-sanitizer-0.3.17-linux-x86_64",
