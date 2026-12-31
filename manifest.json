@@ -1,6 +1,13 @@
 {
-  "latest": "0.3.19",
+  "latest": "0.3.20",
   "versions": [
+    {
+      "version": "0.3.20",
+      "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@2f335209837254d9b739efb4f09e4ae84e50f048/mirror/guardrail-sanitizer-0.3.20-linux-x86_64",
+      "sha256": "2846cf7eda0dfbf83e4ec745003634d2a7407d27d0acd46296946b3b2f929e06",
+      "size": 4344648,
+      "notes": "tool_result 内文本纳入改写(distill/jailbreak 等覆盖工具结果文本，thinking/tool_use/image 不动)；新增 sanitize_schema_keys 键名合规 action(递归 properties/items/$defs/anyOf+同步 required+去重截断幂等，默认 shadow：响应侧 SSE 无反向回填)；规则集 11 条"
+    },
     {
       "version": "0.3.19",
       "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@000e44d31fa5f40e579328c21c5e026fd221cfc2/mirror/guardrail-sanitizer-0.3.19-linux-x86_64",
