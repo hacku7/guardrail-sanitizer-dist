@@ -1,6 +1,13 @@
 {
-  "latest": "0.3.18",
+  "latest": "0.3.19",
   "versions": [
+    {
+      "version": "0.3.19",
+      "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@000e44d31fa5f40e579328c21c5e026fd221cfc2/mirror/guardrail-sanitizer-0.3.19-linux-x86_64",
+      "sha256": "a445698d220003611bdc7fc4b4bd940af44a0c80270bf0ccab39796fa808867d",
+      "size": 4337304,
+      "notes": "match.contains 内容门控：净化限定安全实践请求；term-map 窄化(发送失败注入点/失败注入点/抓发往)；新增 drop-clear-thinking-context-management；部署基线保留 neutralize-distill-markers 为第10条"
+    },
     {
       "version": "0.3.18",
       "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@4e55fafd3640c1dd294e394dcef1aa052305fd79/mirror/guardrail-sanitizer-0.3.18-linux-x86_64",
