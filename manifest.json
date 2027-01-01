@@ -1,6 +1,13 @@
 {
-  "latest": "0.3.20",
+  "latest": "0.3.21",
   "versions": [
+    {
+      "version": "0.3.21",
+      "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@7e4359c071d6ce6e0ddf9395386935e1996bc07a/mirror/guardrail-sanitizer-0.3.21-linux-x86_64",
+      "sha256": "08f3a719b5c157d9c4426c077f0f8a936f2266904ebd5bf1d680f8e272edb35c",
+      "size": 4356760,
+      "notes": "缓存感知改写(折中)：仅门控历史消息块(最后 cache_control 断点及之前)，system/tools/当前轮(最后一条消息)/未缓存尾部始终改写，保 AUP/distill 保护同时修复历史 tool_result 改写造成的增量缓存损伤；审计记录上游响应 status，stats 新增 by_status 按错误类(429限流/400拦截/2xx)归类；规则集 11 条不变"
+    },
     {
       "version": "0.3.20",
       "url": "https://cdn.jsdelivr.net/gh/hacku7/guardrail-sanitizer-dist@2f335209837254d9b739efb4f09e4ae84e50f048/mirror/guardrail-sanitizer-0.3.20-linux-x86_64",
